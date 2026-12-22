@@ -17,7 +17,7 @@ export const PROFILE = {
 
 // Google Drive share link — opens in a new tab everywhere it's used.
 // Not downloaded or copied into the repo.
-export const RESUME_URL = 'https://drive.google.com/file/d/1H4yr0LWZtxemBAe-HFzd1U5Wod6aUZrm/view?usp=sharing'
+export const RESUME_URL = 'https://drive.google.com/file/d/1EbUErqchkT1wxMib-3NkScsf71jKfrsd/view?usp=sharing'
 
 export const NAV_LINKS = [
   { label: 'About', href: '#about' },
